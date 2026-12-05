@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#5154ed" />
+  <meta name="theme-color" content="#14117a" />
   <meta name="apple-itunes-app" content="app-id=6761989769" />
   <meta name="description" content="Lade Readgate im App Store. Lies eine Seite auf Wikipedia, dann geht deine App auf." />
   <link rel="canonical" href="https://readgateapp.com/de/download" />
@@ -106,20 +106,20 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
 
-    body { min-height: 100svh; display: grid; place-items: center; padding: 32px 22px; background: var(--brand); color: #fff; text-align: center; }
+    body { min-height: 100svh; display: grid; place-items: center; padding: 32px 22px; background: var(--brand-deep); color: #fff; text-align: center; }
     main { width: min(100%, 560px); }
     .dl-top { display: flex; justify-content: center; margin-bottom: 36px; }
-    .dl-top .lang { background: var(--brand-shadow); border-color: transparent; }
-    .dl-top .lang a { color: var(--brand-soft); }
+    .dl-top .lang { background: rgba(255,255,255,.1); border-color: transparent; }
+    .dl-top .lang a { color: #c9caff; }
     .dl-top .lang a[aria-current="page"] { background: #fff; color: var(--brand-deep); box-shadow: none; }
-    .logo { width: 76px; height: 76px; margin: 0 auto 28px; border-radius: 18px; box-shadow: 6px 7px 0 var(--brand-shadow); }
+    .logo { width: 96px; height: 96px; margin: 0 auto 28px; border-radius: 22px; box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 18px 40px rgba(0,0,0,.35); }
     h1 { margin: 0; font-size: clamp(42px, 10vw, 64px); line-height: 1.02; font-weight: 800; letter-spacing: -.05em; text-wrap: balance; }
-    p { margin: 20px auto 0; max-width: 460px; font-size: 18px; font-weight: 500; line-height: 1.5; color: var(--brand-soft); }
+    p { margin: 20px auto 0; max-width: 460px; font-size: 18px; font-weight: 500; line-height: 1.5; color: #c9caff; }
     .actions { display: flex; align-items: center; justify-content: center; gap: 22px; margin-top: 34px; }
-    .qr { width: 104px; height: 104px; padding: 8px; border-radius: 18px; background: #fff; box-shadow: 5px 6px 0 var(--brand-shadow); }
+    .qr { width: 104px; height: 104px; padding: 8px; border-radius: 18px; background: #fff; box-shadow: 5px 6px 0 var(--brand); }
     .back { display: inline-flex; min-height: 44px; align-items: center; margin-top: 30px; font-size: 15px; font-weight: 600; color: #fff; text-decoration: none; }
     .back:hover { text-decoration: underline; text-underline-offset: 4px; }
-    .legal { margin-top: 18px; font-size: 12px; line-height: 1.55; color: var(--brand-soft); opacity: .85; }
+    .legal { margin-top: 18px; font-size: 12px; line-height: 1.55; color: #c9caff; opacity: .85; }
     .legal a { color: inherit; text-decoration: underline; }
     @media (max-width: 520px) { .qr { display: none; } .actions .button { width: 100%; } }
   </style>
@@ -127,7 +127,7 @@
 <body>
   <main>
     <div class="dl-top"><nav class="lang" aria-label="Sprache"><a href="/de/download" lang="de" hreflang="de" aria-current="page">DE</a><a href="/download" lang="en" hreflang="en">EN</a></nav></div>
-    <img class="logo" src="/icon-180.png" alt="" width="76" height="76" />
+    <img class="logo" src="/icon-180.png" alt="" width="96" height="96" />
     <h1>Jedes Mal <span class="sticker">klüger.</span></h1>
     <p>Greif zu einer App. Lies zuerst eine kurze Seite auf Wikipedia. Dann geht sie auf. Kostenlos starten, Pro ist freiwillig.</p>
     <div class="actions">
