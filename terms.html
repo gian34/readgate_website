@@ -26,13 +26,14 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --paper:      #fafafa;
+      --line-2:     #e3e0d8;
+      --paper:      #fbfaf7;
       --paper-warm: #eeedf9;
       --ink:        #1d1d1f;
       --ink-sub:    #6e6e73;
       --ink-faint:  #6e6e73;
       --line:       #dcdce1;
-      --brand:      #5856e8;
+      --brand:      #5154ed;
       --serif:      "Inter", Georgia, serif;
       --sans:       -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
     }
@@ -101,11 +102,37 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition: none !important; }
     }
+
+    /* Shared site header and footer, as on the home page. */
+    body { padding: 0 !important; background: var(--paper); }
+    .wrap { width: min(calc(100% - 48px), 760px); max-width: none; padding-bottom: 96px; }
+    .site-nav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--line-2); }
+    .site-nav-inner { width: min(calc(100% - 48px), 1160px); min-height: 64px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+    .site-nav .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 19px; font-weight: 700; letter-spacing: -.035em; }
+    .site-nav .brand img { width: 28px; height: 28px; border-radius: 7px; }
+    .site-nav-end { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+    .lang { display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: #f2f0eb; border: 1px solid var(--line-2); }
+    .lang a { min-width: 40px; min-height: 30px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-decoration: none; color: var(--ink-sub); }
+    .lang a:hover { color: var(--ink); text-decoration: none; }
+    .lang a[aria-current="page"] { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); }
+    .site-nav .get { display: inline-flex; align-items: center; min-height: 38px; padding: 8px 16px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .site-nav .get:hover { background: #4346d8; text-decoration: none; }
+    .site-footer { border-top: 1px solid var(--line-2); padding: 40px 0 36px; font-size: 13px; line-height: 1.6; color: var(--ink-sub); }
+    .site-footer-inner { width: min(calc(100% - 48px), 1160px); margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; }
+    .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+    .site-footer nav a { display: inline-flex; min-height: 40px; align-items: center; color: var(--ink-sub); text-decoration: none; }
+    .site-footer nav a:hover { color: var(--ink); text-decoration: underline; }
+    .site-footer p { margin: 0; width: 100%; font-size: 12px; color: var(--ink-faint); }
+    @media (max-width: 680px) {
+      .wrap { width: calc(100% - 40px); padding-bottom: 64px; }
+      .site-nav-inner, .site-footer-inner { width: calc(100% - 40px); }
+    }
+    @media (max-width: 400px) { .site-nav .brand span { display: none; } }
   </style>
 </head>
 <body>
+  <header class="site-nav"><div class="site-nav-inner"><a class="brand" href="/" aria-label="Readgate home"><img src="/icon-128.png" alt="" width="28" height="28" /><span>Readgate</span></a><div class="site-nav-end"><nav class="lang" aria-label="Language"><a href="/terms" lang="en" hreflang="en" aria-current="page">EN</a><a href="/de/terms" lang="de" hreflang="de">DE</a></nav><a class="get" href="https://apps.apple.com/app/id6761989769">Get the app</a></div></div></header>
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Readgate home"><img src="/icon-128.png" alt="" width="28" height="28" />Readgate</a>
 
     <h1>Terms of Service</h1>
     <p class="meta">For the current Readgate iPhone build. Last updated: October 30, 2026. <a href="/de/terms" hreflang="de" lang="de">Deutsch</a></p>
@@ -183,10 +210,7 @@
 
     <h2>15. Contact</h2>
     <p>For questions about these Terms or your subscription, contact <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>.</p>
-
-    <div class="footer">
-      &copy; 2026 Readgate &middot; <a href="https://apps.apple.com/app/id6761989769">App Store</a> &middot; <a href="/support">Support</a> &middot; <a href="/faq">FAQ</a> &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a>
-    </div>
   </div>
+  <footer class="site-footer"><div class="site-footer-inner"><nav aria-label="Footer"><a href="/faq">FAQ</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/imprint">Imprint</a><a href="mailto:hello@readgateapp.com">Contact</a></nav><p>&copy; 2026 Readgate · Readgate is not affiliated with or endorsed by the Wikimedia Foundation. Wikipedia is a trademark of the Wikimedia Foundation.</p></div></footer>
 </body>
 </html>

@@ -26,12 +26,13 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --paper:      #fafafa;
+      --line-2:     #e3e0d8;
+      --paper:      #fbfaf7;
       --ink:        #1d1d1f;
       --ink-sub:    #6e6e73;
       --ink-faint:  #6e6e73;
       --line:       #dcdce1;
-      --brand:      #5856e8;
+      --brand:      #5154ed;
       --serif:      "Inter", Georgia, serif;
       --sans:       -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
     }
@@ -90,19 +91,52 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition: none !important; }
     }
+
+    /* Shared site header and footer, as on the home page. */
+    body { padding: 0 !important; background: var(--paper); }
+    .wrap { width: min(calc(100% - 48px), 760px); max-width: none; padding-bottom: 96px; }
+    .site-nav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--line-2); }
+    .site-nav-inner { width: min(calc(100% - 48px), 1160px); min-height: 64px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+    .site-nav .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 19px; font-weight: 700; letter-spacing: -.035em; }
+    .site-nav .brand img { width: 28px; height: 28px; border-radius: 7px; }
+    .site-nav-end { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+    .lang { display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: #f2f0eb; border: 1px solid var(--line-2); }
+    .lang a { min-width: 40px; min-height: 30px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-decoration: none; color: var(--ink-sub); }
+    .lang a:hover { color: var(--ink); text-decoration: none; }
+    .lang a[aria-current="page"] { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); }
+    .site-nav .get { display: inline-flex; align-items: center; min-height: 38px; padding: 8px 16px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .site-nav .get:hover { background: #4346d8; text-decoration: none; }
+    .site-footer { border-top: 1px solid var(--line-2); padding: 40px 0 36px; font-size: 13px; line-height: 1.6; color: var(--ink-sub); }
+    .site-footer-inner { width: min(calc(100% - 48px), 1160px); margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; }
+    .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+    .site-footer nav a { display: inline-flex; min-height: 40px; align-items: center; color: var(--ink-sub); text-decoration: none; }
+    .site-footer nav a:hover { color: var(--ink); text-decoration: underline; }
+    .site-footer p { margin: 0; width: 100%; font-size: 12px; color: var(--ink-faint); }
+    @media (max-width: 680px) {
+      .wrap { width: calc(100% - 40px); padding-bottom: 64px; }
+      .site-nav-inner, .site-footer-inner { width: calc(100% - 40px); }
+    }
+    @media (max-width: 400px) { .site-nav .brand span { display: none; } }
   </style>
 </head>
 <body>
+  <header class="site-nav"><div class="site-nav-inner"><a class="brand" href="/de/" aria-label="Readgate Startseite"><img src="/icon-128.png" alt="" width="28" height="28" /><span>Readgate</span></a><div class="site-nav-end"><nav class="lang" aria-label="Sprache"><a href="/de/privacy" lang="de" hreflang="de" aria-current="page">DE</a><a href="/privacy" lang="en" hreflang="en">EN</a></nav><a class="get" href="https://apps.apple.com/app/id6761989769">App laden</a></div></div></header>
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Readgate Startseite"><img src="/icon-128.png" alt="" width="28" height="28" />Readgate</a>
 
     <h1>Datenschutzerklärung</h1>
-    <p class="meta">Für die aktuelle Readgate App für iPhone und die Website. Stand: 30. Oktober 2026. <a href="/privacy" hreflang="en" lang="en">English</a></p>
+    <p class="meta">Für die aktuelle Readgate App für iPhone und die Website. Stand: 5. Dezember 2026. <a href="/privacy" hreflang="en" lang="en">English</a></p>
 
     <p>Readgate legt einen kurzen Lernmoment vor ausgewählte Apps und Websites. Diese Erklärung beschreibt, welche Daten auf deinem iPhone bleiben, welche wenigen Daten Dienstleister verarbeiten und welche Wahl du hast.</p>
 
     <h2>1. Geltungsbereich und Kontakt</h2>
-    <p>Diese Erklärung gilt für die Readgate App für iPhone, ihre iOS-Erweiterungen, readgateapp.com und Supportanfragen an uns. Readgate ist für die hier beschriebene Verarbeitung verantwortlich, soweit ein Anbieter nicht eigenständig nach seinen eigenen Bedingungen handelt. Fragen und Anfragen zum Datenschutz kannst du an <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a> schicken.</p>
+    <p>Diese Erklärung gilt für die Readgate App für iPhone, ihre iOS-Erweiterungen, readgateapp.com und Supportanfragen an uns. Verantwortlich für die hier beschriebene Verarbeitung ist:</p>
+    <p>Ioannis Mpairaktaridis<br />
+      Readgate<br />
+      c/o Akteno#2950<br />
+      Am Hauptbahnhof 12<br />
+      60329 Frankfurt am Main<br />
+      Deutschland</p>
+    <p>Handelt ein Anbieter eigenständig nach seinen eigenen Bedingungen, ist er für seine Verarbeitung selbst verantwortlich. Fragen und Anfragen zum Datenschutz kannst du an <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a> schicken.</p>
     <p>Readgate braucht kein Konto. Readgate nutzt keine Werbe-IDs, verkauft keine personenbezogenen Daten und nutzt keine Daten für Werbung von Dritten.</p>
 
     <h2>2. Daten auf deinem Gerät</h2>
@@ -135,7 +169,7 @@
 
     <h2>7. Mitteilungen, Website und Support</h2>
     <p>Readgate fragt nach der Erlaubnis für lokale Mitteilungen. Sie sind freiwillig, bringen dich vom iOS-Sperrbildschirm zurück zu Readgate und erinnern dich kurz bevor eine Entsperrung endet. Die aktuelle App meldet sich nicht für Werbemitteilungen an und lädt kein Push-Token hoch.</p>
-    <p>Die aktuelle Website setzt keine Werbe- oder Analyse-Cookies. Der Hoster kann übliche Zugriffsprotokolle verarbeiten, die nötig sind, um die Seite auszuliefern und abzusichern.</p>
+    <p>Die Website setzt keine Cookies und nutzt keine Analyse oder Werbung. Schriften und Bilder liegen auf unserem eigenen Server, es werden keine Inhalte von Dritten nachgeladen. Gehostet wird readgateapp.com bei GitHub Pages, einem Dienst von GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub deine IP Adresse, Datum und Uhrzeit, die aufgerufene Seite, den Referrer und die Kennung deines Browsers, um die Seite auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und erreichbaren Website (Art. 6 Abs. 1 lit. f DSGVO). GitHub ist unter dem EU US Data Privacy Framework zertifiziert (Art. 45 DSGVO). Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
     <p>Wenn du dem Support schreibst, erhalten wir deine E-Mail-Adresse, deine Nachricht und alles, was du anhängst, etwa Bildschirmfotos, eine Bildschirmaufnahme, Gerätemodell, iOS-Version oder App-Version. Schick bitte nur, was wir zur Klärung deiner Anfrage brauchen.</p>
 
     <h2>8. Daten, die wir nicht absichtlich erheben</h2>
@@ -147,7 +181,7 @@
     </ul>
 
     <h2>9. Zwecke und Rechtsgrundlagen</h2>
-    <p>Wo die DSGVO, die UK GDPR oder ein vergleichbares Gesetz gilt, verarbeitet Readgate Daten, soweit dies nötig ist, um die App und die Abos bereitzustellen, die du anforderst, um rechtliche Pflichten zu erfüllen, und aus berechtigtem Interesse, den Dienst abzusichern, Fehler zu beheben, Kaufbetrug zu verhindern und zu verstehen, ob die wichtigsten Abläufe der App funktionieren. Diese Interessen werden gegen den geringen Umfang und die pseudonyme Art der Daten abgewogen. Wo eine Einwilligung gesetzlich nötig ist, wird sie gesondert erfragt und kann widerrufen werden.</p>
+    <p>Wo die DSGVO, die UK GDPR oder ein vergleichbares Gesetz gilt, verarbeitet Readgate Daten, soweit dies nötig ist, um die App und die Abos bereitzustellen, die du anforderst (Art. 6 Abs. 1 lit. b DSGVO), um rechtliche Pflichten zu erfüllen (Art. 6 Abs. 1 lit. c DSGVO), und aus berechtigtem Interesse (Art. 6 Abs. 1 lit. f DSGVO), den Dienst abzusichern, Fehler zu beheben, Kaufbetrug zu verhindern und zu verstehen, ob die wichtigsten Abläufe der App funktionieren. Diese Interessen werden gegen den geringen Umfang und die pseudonyme Art der Daten abgewogen. Wo eine Einwilligung gesetzlich nötig ist, wird sie gesondert erfragt und kann widerrufen werden.</p>
 
     <h2>10. Weitergabe und Verarbeitung im Ausland</h2>
     <p>Daten werden nur an die oben genannten Anbieter weitergegeben, soweit sie für deren Aufgabe nötig sind: Apple und RevenueCat für Käufe, PostHog für die Produktanalyse, Sentry für die Fehlersuche, Wikimedia-Dienste für Inhalte aus dem Netz, der Hoster der Website für Auslieferung und Sicherheit und der E-Mail-Anbieter für den Support. Wir können Daten außerdem offenlegen, wenn das Gesetz es verlangt oder es nötig ist, um Nutzer, Readgate oder die Öffentlichkeit zu schützen.</p>
@@ -163,7 +197,7 @@
     </ul>
 
     <h2>12. Deine Rechte</h2>
-    <p>Je nachdem, wo du lebst, hast du das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung, das Recht, der Verarbeitung zu widersprechen, eine übertragbare Kopie bestimmter Daten zu erhalten, eine Einwilligung zu widerrufen und dich bei einer Datenschutzaufsichtsbehörde zu beschweren. Schreib dafür an <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>.</p>
+    <p>Je nachdem, wo du lebst, hast du das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung, das Recht, der Verarbeitung zu widersprechen, eine übertragbare Kopie bestimmter Daten zu erhalten, eine Einwilligung zu widerrufen und dich bei einer Datenschutzaufsichtsbehörde zu beschweren, etwa beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit. Schreib dafür an <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>.</p>
     <p>Weil Readgate kein Konto hat und die meisten Daten nur auf deinem Gerät liegen, können wir einen bestimmten Analyse-, Fehler- oder Kaufdatensatz eventuell nur finden, wenn du uns die passende anonyme Kennung oder Kaufdaten nennst. Deinen lokalen Verlauf löschst du, indem du die App löschst. Mitteilungen und den Zugriff auf die Bildschirmzeit verwaltest du in den Einstellungen deines iPhones.</p>
 
     <h2>13. Kinder</h2>
@@ -174,10 +208,7 @@
 
     <h2>15. Änderungen und Kontakt</h2>
     <p>Ändert sich der Umgang mit Daten bei Readgate, werden diese Erklärung und ihr Datum aktualisiert. Wesentliche Änderungen teilen wir mit, wo das vorgeschrieben ist. Bei Fragen oder Anfragen zum Datenschutz schreib an <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>.</p>
-
-    <div class="footer">
-      &copy; 2026 Readgate &middot; <a href="/support">Support</a> &middot; <a href="/faq">FAQ</a> &middot; <a href="/de/privacy">Datenschutzerklärung</a> &middot; <a href="/de/terms">Nutzungsbedingungen</a>
-    </div>
   </div>
+  <footer class="site-footer"><div class="site-footer-inner"><nav aria-label="Footer"><a href="/de/faq">FAQ</a><a href="/de/support">Support</a><a href="/de/privacy">Datenschutz</a><a href="/de/terms">Nutzungsbedingungen</a><a href="/impressum">Impressum</a><a href="mailto:hello@readgateapp.com">Kontakt</a></nav><p>&copy; 2026 Readgate · Readgate gehört nicht zur Wikimedia Foundation und wird nicht von ihr unterstützt. Wikipedia ist eine Marke der Wikimedia Foundation.</p></div></footer>
 </body>
 </html>

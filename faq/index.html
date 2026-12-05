@@ -7,6 +7,9 @@
   <title>FAQ · Readgate App Blocker &amp; Screen Time</title>
   <meta name="description" content="Readgate FAQ: reading gates, shared unlocks, Quick access, troubleshooting, notifications, offline content, privacy, Free, Pro, and subscriptions." />
   <link rel="canonical" href="https://readgateapp.com/faq" />
+  <link rel="alternate" hreflang="en" href="https://readgateapp.com/faq" />
+  <link rel="alternate" hreflang="de" href="https://readgateapp.com/de/faq" />
+  <link rel="alternate" hreflang="x-default" href="https://readgateapp.com/faq" />
   <link rel="icon" type="image/png" href="/icon-128.png" />
   <link rel="apple-touch-icon" href="/icon-180.png" />
   <meta property="og:image" content="https://readgateapp.com/og-image.png" />
@@ -27,7 +30,7 @@
       {
         "@type": "Question",
         "name": "Which devices and languages are supported?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Readgate is made for iPhone and requires iOS 18 or later. It uses your iPhone's language where Readgate has it, and English otherwise." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Readgate is made for iPhone and requires iOS 18 or later. It speaks English and German and follows your iPhone's language. You can also choose the language in Settings, under Language. On a German iPhone, your reads come from the German Wikipedia." }
       },
       {
         "@type": "Question",
@@ -122,7 +125,7 @@
       {
         "@type": "Question",
         "name": "Where do the reads come from?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Readgate shows three kinds of text. Wikipedia articles. Public domain passages, quoted word for word. Summaries of named public domain books, inside book courses. Network content is fetched directly from the source when needed, and every read names its source. A small set of Wikipedia articles and passages is built into the app for offline use." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Most reads are Wikipedia articles, shortened to about a minute, with a link to the full article and its license. Stoic quotes and passages from classic books are public domain texts, quoted word for word. Classics are in English. Network content is fetched directly from the source when needed, and every read names its source. A small set of Wikipedia articles and passages is built into the app for offline use." }
       },
       {
         "@type": "Question",
@@ -136,12 +139,13 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --paper:      #fafafa;
+      --line-2:     #e3e0d8;
+      --paper:      #fbfaf7;
       --ink:        #1d1d1f;
       --ink-sub:    #6e6e73;
       --ink-faint:  #6e6e73;
       --line:       #dcdce1;
-      --brand:      #5856e8;
+      --brand:      #5154ed;
       --serif:      "Inter", Georgia, serif;
       --sans:       -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
     }
@@ -230,14 +234,40 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition: none !important; }
     }
+
+    /* Shared site header and footer, as on the home page. */
+    body { padding: 0 !important; background: var(--paper); }
+    .wrap { width: min(calc(100% - 48px), 760px); max-width: none; padding-bottom: 96px; }
+    .site-nav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--line-2); }
+    .site-nav-inner { width: min(calc(100% - 48px), 1160px); min-height: 64px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+    .site-nav .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 19px; font-weight: 700; letter-spacing: -.035em; }
+    .site-nav .brand img { width: 28px; height: 28px; border-radius: 7px; }
+    .site-nav-end { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+    .lang { display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: #f2f0eb; border: 1px solid var(--line-2); }
+    .lang a { min-width: 40px; min-height: 30px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-decoration: none; color: var(--ink-sub); }
+    .lang a:hover { color: var(--ink); text-decoration: none; }
+    .lang a[aria-current="page"] { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); }
+    .site-nav .get { display: inline-flex; align-items: center; min-height: 38px; padding: 8px 16px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .site-nav .get:hover { background: #4346d8; text-decoration: none; }
+    .site-footer { border-top: 1px solid var(--line-2); padding: 40px 0 36px; font-size: 13px; line-height: 1.6; color: var(--ink-sub); }
+    .site-footer-inner { width: min(calc(100% - 48px), 1160px); margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; }
+    .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+    .site-footer nav a { display: inline-flex; min-height: 40px; align-items: center; color: var(--ink-sub); text-decoration: none; }
+    .site-footer nav a:hover { color: var(--ink); text-decoration: underline; }
+    .site-footer p { margin: 0; width: 100%; font-size: 12px; color: var(--ink-faint); }
+    @media (max-width: 680px) {
+      .wrap { width: calc(100% - 40px); padding-bottom: 64px; }
+      .site-nav-inner, .site-footer-inner { width: calc(100% - 40px); }
+    }
+    @media (max-width: 400px) { .site-nav .brand span { display: none; } }
   </style>
 </head>
 <body>
+  <header class="site-nav"><div class="site-nav-inner"><a class="brand" href="/" aria-label="Readgate home"><img src="/icon-128.png" alt="" width="28" height="28" /><span>Readgate</span></a><div class="site-nav-end"><nav class="lang" aria-label="Language"><a href="/faq" lang="en" hreflang="en" aria-current="page">EN</a><a href="/de/faq" lang="de" hreflang="de">DE</a></nav><a class="get" href="https://apps.apple.com/app/id6761989769">Get the app</a></div></div></header>
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Readgate home"><img src="/icon-128.png" alt="" width="28" height="28" />Readgate</a>
 
     <h1>FAQ</h1>
-    <p class="meta">Updated October 30, 2026. Can't find an answer? <a href="mailto:hello@readgateapp.com">Contact support.</a></p>
+    <p class="meta">Updated December 5, 2026. Can't find an answer? <a href="mailto:hello@readgateapp.com">Contact support.</a></p>
 
     <section aria-labelledby="faq-usage">
       <h2 id="faq-usage">Using Readgate</h2>
@@ -246,7 +276,7 @@
         <details>
           <summary>Which devices and languages are supported?</summary>
           <div class="faq-answer">
-            <p>Readgate is made for iPhone and requires iOS 18 or later. It uses your iPhone's language where Readgate has it, and English otherwise.</p>
+            <p>Readgate is made for iPhone and requires iOS 18 or later. It speaks English and German and follows your iPhone's language. You can also choose the language in Settings, under Language. On a German iPhone, your reads come from the German Wikipedia.</p>
           </div>
         </details>
 
@@ -414,7 +444,7 @@
         <details>
           <summary>Where do the reads come from?</summary>
           <div class="faq-answer">
-            <p>Readgate shows three kinds of text. Wikipedia articles. Public domain passages, quoted word for word. Summaries of named public domain books, inside book courses.</p>
+            <p>Most reads are Wikipedia articles, shortened to about a minute, with a link to the full article and its license. Stoic quotes and passages from classic books are public domain texts, quoted word for word. Classics are in English.</p>
             <p>Network content is fetched directly from the source when needed, and every read names its source. A small set of Wikipedia articles and passages is built into the app for offline use.</p>
           </div>
         </details>
@@ -428,10 +458,7 @@
 
       </div>
     </section>
-
-    <div class="footer">
-      &copy; 2026 Readgate &middot; <a href="/support">Support</a> &middot; <a href="/faq">FAQ</a> &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a>
-    </div>
   </div>
+  <footer class="site-footer"><div class="site-footer-inner"><nav aria-label="Footer"><a href="/faq">FAQ</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/imprint">Imprint</a><a href="mailto:hello@readgateapp.com">Contact</a></nav><p>&copy; 2026 Readgate · Readgate is not affiliated with or endorsed by the Wikimedia Foundation. Wikipedia is a trademark of the Wikimedia Foundation.</p></div></footer>
 </body>
 </html>
