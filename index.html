@@ -194,16 +194,17 @@
     .step:last-child .step-shot { display: flex; align-items: flex-end; border: 9px solid #121214; border-top: 0; border-radius: 0 0 40px 40px; }
 
     .discover { display: grid; grid-template-columns: 1.05fr .95fr; gap: 64px; align-items: center; }
-    .worlds { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin: 30px 0 0; padding: 0; }
-    .worlds li { padding: 9px 15px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 14px; font-weight: 600; }
-    .worlds li:nth-child(odd) { transform: rotate(-1.5deg); }
-    .worlds li:nth-child(even) { transform: rotate(1.5deg); }
     .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 40px 0 0; }
     .facts div { padding-top: 16px; border-top: 2px solid var(--ink); }
-    .facts dt { font-size: 30px; font-weight: 800; letter-spacing: -.04em; color: var(--brand-deep); }
+    .facts dt { font-size: 20px; font-weight: 800; letter-spacing: -.03em; color: var(--brand-deep); }
     .facts dd { margin: 6px 0 0; font-size: 14px; line-height: 1.4; color: var(--muted); }
-    .discover-media { display: flex; justify-content: center; padding: 56px 24px 0; height: 620px; overflow: hidden; border-radius: 36px; background: var(--brand); }
-    .discover-phone { --w: 320px; box-shadow: 0 2px 2px rgba(0,0,0,.25), 16px 20px 0 var(--brand-shadow); }
+    .discover-media { position: relative; height: 520px; overflow: hidden; border-radius: 36px; background: var(--brand); }
+    .collage { position: absolute; inset: 0; }
+    .collage .card { --cw: 196px; position: absolute; }
+    .collage .c1 { left: 36px; top: 34px; transform: rotate(-6deg); }
+    .collage .c2 { right: 36px; top: 62px; transform: rotate(5deg); }
+    .collage .c3 { left: 52px; bottom: 58px; transform: rotate(4deg); }
+    .collage .c4 { right: 44px; bottom: 30px; transform: rotate(-5deg); }
 
     .priv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 56px; }
     .priv-card { padding: 30px; border-radius: 26px; background: var(--card); border: 1px solid var(--line); }
@@ -270,10 +271,13 @@
       .section-copy { font-size: 17px; }
       .step-shot { height: 330px; }
       .facts { grid-template-columns: 1fr; gap: 0; }
-      .facts div { display: flex; align-items: baseline; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); }
-      .facts dt { font-size: 24px; min-width: 76px; }
-      .discover-media { height: 500px; padding-top: 40px; }
-      .discover-phone { --w: 260px; }
+      .facts div { padding: 14px 0; border-top: 1px solid var(--line); }
+      .discover-media { height: 380px; }
+      .collage .card { --cw: 136px; }
+      .collage .c1 { left: 14px; top: 24px; }
+      .collage .c2 { right: 14px; top: 48px; }
+      .collage .c3 { left: 22px; bottom: 44px; }
+      .collage .c4 { right: 18px; bottom: 22px; }
       .plan { padding: 28px; }
       .download { padding: 88px 0; }
       .download-qr { display: none; }
@@ -325,13 +329,12 @@
       <div class="shell discover">
         <div class="discover-text reveal">
           <p class="section-label">Discover</p>
-          <h2 class="section-title">Twelve worlds,<br /><span class="muted">from mysteries to space.</span></h2>
-          <p class="section-copy">Follow a reading series one part at a time. Search all of Wikipedia, save articles for later and see what Wikipedia features today.</p>
-          <ul class="worlds"><li>Mysteries</li><li>Lost worlds</li><li>Strange nature</li><li>Space</li><li>Everyday explained</li><li>Art and stories</li><li>Words</li><li>People</li><li>Mind</li><li>Discipline</li><li>Skills</li><li>Work and money</li></ul>
-          <dl class="facts"><div><dt>69</dt><dd>reading series in 12 worlds</dd></div><div><dt>All</dt><dd>of Wikipedia to search</dd></div><div><dt>Offline</dt><dd>reads built into the app</dd></div></dl>
+          <h2 class="section-title">Curious for more?<br /><span class="muted">Keep reading.</span></h2>
+          <p class="section-copy">Discover is there when one page is not enough. Follow a reading series or look up anything on Wikipedia.</p>
+          <dl class="facts"><div><dt>Reading series</dt><dd>Big topics, one short part at a time.</dd></div><div><dt>Search</dt><dd>Any article on Wikipedia.</dd></div><div><dt>Saved</dt><dd>Keep what you want to read later.</dd></div></dl>
         </div>
         <div class="discover-media reveal">
-          <div class="device discover-phone"><div class="device-screen"><img src="/screenshots/readgate-en-discover-2026-12-05.webp" alt="Readgate Discover with the worlds Mysteries, Lost worlds and Strange nature" width="780" height="1696" loading="lazy" decoding="async" /></div></div>
+          <div class="collage" aria-hidden="true"><figure class="card c1"><img src="/screenshots/wall/great-wave.webp" alt="" loading="lazy" decoding="async" /><figcaption><b>The Great Wave</b><span>Art</span></figcaption></figure><figure class="card c2"><img src="/screenshots/wall/pluto.webp" alt="" loading="lazy" decoding="async" /><figcaption><b>Pluto</b><span>Space</span></figcaption></figure><figure class="card c3"><img src="/screenshots/wall/colosseum.webp" alt="" loading="lazy" decoding="async" /><figcaption><b>Colosseum</b><span>History</span></figcaption></figure><figure class="card c4"><img src="/screenshots/wall/brain.webp" alt="" loading="lazy" decoding="async" /><figcaption><b>Brain</b><span>Mind</span></figcaption></figure></div>
         </div>
       </div>
     </section>
