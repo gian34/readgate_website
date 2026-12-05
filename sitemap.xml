@@ -1,50 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://readgateapp.com/</loc>
-    <lastmod>2026-07-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/" />
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/download</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/download" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/download" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/download" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/de/download</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/download" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/download" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/download" />
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/faq</loc>
-    <lastmod>2026-07-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/faq" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/faq" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/de/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/faq" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/faq" />
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/support</loc>
-    <lastmod>2026-07-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/support" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/support" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/support" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/de/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/support" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/support" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/support" />
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/privacy</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://readgateapp.com/terms</loc>
-    <lastmod>2026-07-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/de/privacy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-07-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/de/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/imprint</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/imprint" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/impressum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/imprint" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/impressum</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/imprint" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/impressum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/imprint" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>

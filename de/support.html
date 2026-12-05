@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-itunes-app" content="app-id=6761989769" />
+  <title>Support · Readgate</title>
+  <meta name="description" content="Hilfe zu Readgate: Einrichten, Bildschirmzeit, Reading Gates, Pro und Kontakt." />
+  <link rel="canonical" href="https://readgateapp.com/de/support" />
+  <link rel="alternate" hreflang="en" href="https://readgateapp.com/support" />
+  <link rel="alternate" hreflang="de" href="https://readgateapp.com/de/support" />
+  <link rel="alternate" hreflang="x-default" href="https://readgateapp.com/support" />
+  <link rel="icon" type="image/png" href="/icon-128.png" />
+  <link rel="apple-touch-icon" href="/icon-180.png" />
+  <meta property="og:image" content="https://readgateapp.com/og-image.png" />
+  <meta property="og:image:secure_url" content="https://readgateapp.com/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Readgate logo" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://readgateapp.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Readgate logo" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --line-2:     #e3e0d8;
+      --paper:      #fbfaf7;
+      --ink:        #1d1d1f;
+      --ink-sub:    #6e6e73;
+      --ink-faint:  #6e6e73;
+      --line:       #dcdce1;
+      --brand:      #5154ed;
+      --serif:      "Inter", Georgia, serif;
+      --sans:       -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--paper);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.7;
+      padding: 0 24px 96px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding-top: 44px; }
+
+    .logo {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 20px; font-weight: 650; letter-spacing: -.045em;
+      color: var(--ink); text-decoration: none;
+      margin-bottom: clamp(48px, 8vw, 80px);
+    }
+    .logo img { width: 28px; height: 28px; border-radius: 8px; }
+
+    h1 {
+      font-family: var(--sans); font-weight: 650; color: var(--ink);
+      font-size: clamp(40px, 7vw, 66px); line-height: 1.04;
+      letter-spacing: -.055em; margin-bottom: 18px;
+    }
+    .meta { font-size: 15px; color: var(--ink-sub); margin-bottom: clamp(36px, 6vw, 52px); }
+
+    h2 { font-family: var(--sans); font-weight: 600; font-size: 23px;
+      letter-spacing: -0.02em; color: var(--ink); margin: 40px 0 12px; }
+    p { color: var(--ink-sub); margin-bottom: 14px; }
+    ul { color: var(--ink-sub); padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 7px; }
+    strong { color: var(--ink); font-weight: 600; }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .footer {
+      margin-top: clamp(56px, 9vw, 80px); padding-top: 26px;
+      border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--ink-faint);
+    }
+    .footer a { color: var(--ink-sub); }
+
+    :focus-visible { outline: 3px solid var(--brand); outline-offset: 4px; }
+    .footer a { display: inline-block; min-height: 44px; padding-block: 10px; }
+    @media (max-width: 680px) {
+      body { padding-inline: 20px; padding-bottom: 64px; }
+      .wrap { padding-top: 28px; }
+      .logo { margin-bottom: 44px; font-size: 18px; }
+      h1 { font-size: clamp(38px, 10vw, 54px); }
+      h2 { font-size: 21px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+
+    /* Shared site header and footer, as on the home page. */
+    body { padding: 0 !important; background: var(--paper); }
+    .wrap h1 { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+    .wrap { width: min(calc(100% - 48px), 760px); max-width: none; padding-bottom: 96px; }
+    .site-nav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--line-2); }
+    .site-nav-inner { width: min(calc(100% - 48px), 1160px); min-height: 64px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+    .site-nav .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 19px; font-weight: 700; letter-spacing: -.035em; }
+    .site-nav .brand img { width: 28px; height: 28px; border-radius: 7px; }
+    .site-nav-end { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+    .lang { display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: #f2f0eb; border: 1px solid var(--line-2); }
+    .lang a { min-width: 40px; min-height: 30px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-decoration: none; color: var(--ink-sub); }
+    .lang a:hover { color: var(--ink); text-decoration: none; }
+    .lang a[aria-current="page"] { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); }
+    .site-nav .get { display: inline-flex; align-items: center; min-height: 38px; padding: 8px 16px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .site-nav .get:hover { background: #4346d8; text-decoration: none; }
+    .site-footer { border-top: 1px solid var(--line-2); padding: 40px 0 36px; font-size: 13px; line-height: 1.6; color: var(--ink-sub); }
+    .site-footer-inner { width: min(calc(100% - 48px), 1160px); margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; }
+    .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+    .site-footer nav a { display: inline-flex; min-height: 40px; align-items: center; color: var(--ink-sub); text-decoration: none; }
+    .site-footer nav a:hover { color: var(--ink); text-decoration: underline; }
+    .site-footer p { margin: 0; width: 100%; font-size: 12px; color: var(--ink-faint); }
+    @media (max-width: 680px) {
+      .wrap { width: calc(100% - 40px); padding-bottom: 64px; }
+      .site-nav-inner, .site-footer-inner { width: calc(100% - 40px); }
+    }
+    @media (max-width: 400px) { .site-nav .brand span { display: none; } }
+  </style>
+</head>
+<body>
+  <header class="site-nav"><div class="site-nav-inner"><a class="brand" href="/de/" aria-label="Readgate Startseite"><img src="/icon-128.png" alt="" width="28" height="28" /><span>Readgate</span></a><div class="site-nav-end"><nav class="lang" aria-label="Sprache"><a href="/de/support" lang="de" hreflang="de" aria-current="page">DE</a><a href="/support" lang="en" hreflang="en">EN</a></nav><a class="get" href="https://apps.apple.com/app/id6761989769">App laden</a></div></div></header>
+  <div class="wrap">
+
+    <h1>Support</h1>
+    <p class="meta">Hilfe für alle, die Readgate nutzen. Stand: 5. Dezember 2026.</p>
+
+    <p>Readgate gibt es im App Store: <a href="https://apps.apple.com/app/id6761989769">Readgate im App Store</a>.</p>
+    <p>Wenn du Hilfe brauchst, schreib an <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>.</p>
+
+    <h2>1. Was du brauchst</h2>
+    <p>Readgate ist fürs iPhone gemacht und braucht iOS 18.0 oder neuer. Das Reading Gate läuft nur auf einem echten iPhone. Im Simulator gibt es Apples Sperre der Bildschirmzeit nicht.</p>
+
+    <h2>2. So funktioniert Readgate</h2>
+    <p>Wähl in den Einstellungen unter Apps verwalten eine App oder Website. Öffnest du sie, zeigt iOS ihr Reading Gate. Tippe dort auf „Jetzt lesen“ und lies den kurzen Read in Readgate zu Ende. Dann gehen alle ausgewählten Apps und Websites zusammen für eine Pause auf.</p>
+    <p>Mit Pro kannst du alle ausgewählten Apps über Quick Access auch kurz öffnen, ohne zu lesen. Wie lange und wie oft am Tag, legst du in den Einstellungen unter Quick Access fest. Gezählt wird für alle geschützten Apps zusammen, und um Mitternacht fängt die Zählung neu an.</p>
+
+    <h2>3. Einrichten in vier Schritten</h2>
+    <ul>
+      <li>Öffne in den Einstellungen des iPhones Bildschirmzeit, dann Apps mit Zugriff auf Bildschirmzeit, und erlaube Readgate.</li>
+      <li>Öffne in Readgate die Einstellungen, dann Apps verwalten, und speichere mindestens eine App oder Website.</li>
+      <li>Mitteilungen kannst du erlauben, musst du aber nicht. Bis iOS 26.4 bringen sie dich vom Reading Gate zu Readgate. Ab iOS 26.5 öffnet sich Readgate direkt. Sie können dich auch erinnern, kurz bevor deine Pause endet.</li>
+      <li>Hast du den Zugriff auf die Bildschirmzeit geändert, öffne Readgate einmal. Dann richtet es deine Reading Gates neu ein.</li>
+    </ul>
+
+    <h2>4. Wenn das Reading Gate nicht erscheint</h2>
+    <ul>
+      <li>Prüf, ob Readgate Zugriff auf die Bildschirmzeit hat und ob die App unter Apps verwalten noch ausgewählt ist.</li>
+      <li>Prüf, ob noch eine Pause, Quick Access oder eine Schonfrist läuft. Solange das läuft, bleiben deine Apps offen.</li>
+      <li>Nutzt du mit Pro einen Zeitplan? Dann prüf, ob er gerade gilt.</li>
+      <li>Öffne Readgate einmal. Dann richtet es deine Reading Gates neu ein.</li>
+      <li>Kommt das Reading Gate immer noch nicht, starte dein iPhone neu und öffne Readgate wieder.</li>
+    </ul>
+
+    <h2>5. Wenn sich der Read nicht öffnet</h2>
+    <p>Tippst du am Reading Gate auf „Jetzt lesen“ und landest nicht beim Read, öffne Readgate selbst. Dein Read sollte dort schon warten. Ab iOS 26.5 kommt dabei keine Mitteilung, das ist normal. Kommt auf älteren Versionen keine Mitteilung, prüf in den Einstellungen des iPhones, ob Readgate Mitteilungen senden darf.</p>
+
+    <h2>6. Wenn eine App nach dem Lesen gesperrt bleibt</h2>
+    <p>Warte auf die Bestätigung, bevor du zur App oder Website zurückgehst. Meldet Readgate einen Fehler beim Entsperren, geh zurück zu Readgate und versuch es noch einmal. Readgate kann nur seine eigene Sperre lösen. Sperrt auch ScreenZen, Opal, one sec oder ein Limit in der Bildschirmzeit die App? Dann nimm sie dort heraus.</p>
+
+    <h2>7. Inhalte und Lesen ohne Internet</h2>
+    <p>Einige Artikel aus Wikipedia sind schon in der App und funktionieren ohne Internet. Neue Artikel, Updates der Konfiguration und einige Bilder brauchen eine Verbindung. Lädt ein Inhalt aus dem Netz nicht, öffnet Readgate wenn möglich einen der eingebauten Artikel.</p>
+
+    <h2>8. Pro, Abrechnung und Wiederherstellen</h2>
+    <p>Verwalten oder kündigen kannst du Pro in den Einstellungen von Readgate oder in den Abos deines Apple Accounts. Löschst du Readgate, läuft dein Abo weiter. Nach einer Neuinstallation oder auf einem neuen Gerät tippst du auf Käufe wiederherstellen. Erstattungen bearbeitet Apple unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Käufe wiederherstellen holt Pro zurück, deinen Leseverlauf nicht.</p>
+
+    <h2>9. Daten auf deinem iPhone</h2>
+    <p>Leseverlauf, Streaks, Einstellungen und Fortschritt liegen auf deinem iPhone. Löschst du Readgate oder seine Daten, sind sie weg. Kaufbelege bleiben bei Apple und RevenueCat, damit sich ein laufendes Abo wiederherstellen lässt.</p>
+
+    <h2>10. Wenn du dem Support schreibst</h2>
+    <p>Bitte schick uns:</p>
+    <ul>
+      <li>Welches iPhone du hast und welche Version von iOS darauf läuft.</li>
+      <li>Die Version von Readgate.</li>
+      <li>Kurz, was nicht klappt, und welche Schritte dazu führen.</li>
+      <li>Geht es ums Einrichten: Bildschirmfotos oder eine Bildschirmaufnahme vom Reading Gate, von der Mitteilung und vom Read.</li>
+    </ul>
+    <p>Schick bitte keine Namen geschützter Apps, keine privaten Nachrichten und nichts anderes, was wir für dein Problem nicht brauchen.</p>
+  </div>
+  <footer class="site-footer"><div class="site-footer-inner"><nav aria-label="Footer"><a href="/de/faq">FAQ</a><a href="/de/support">Support</a><a href="/de/privacy">Datenschutz</a><a href="/de/terms">Nutzungsbedingungen</a><a href="/impressum">Impressum</a><a href="mailto:hello@readgateapp.com">Kontakt</a></nav><p>&copy; 2026 Readgate · Readgate gehört nicht zur Wikimedia Foundation und wird nicht von ihr unterstützt. Wikipedia ist eine Marke der Wikimedia Foundation.</p></div></footer>
+</body>
+</html>
