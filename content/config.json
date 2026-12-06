@@ -9,7 +9,8 @@
   "features": {
     "articleNetwork": true,
     "featuredArticles": false,
-    "randomArticles": false
+    "randomArticles": false,
+    "hardOnboardingOffer": true
   },
   "killSwitches": {
     "articleNetwork": false,
