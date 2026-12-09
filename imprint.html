@@ -98,10 +98,12 @@
     .site-nav .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 19px; font-weight: 700; letter-spacing: -.035em; }
     .site-nav .brand img { width: 28px; height: 28px; border-radius: 7px; }
     .site-nav-end { margin-left: auto; display: flex; align-items: center; gap: 12px; }
-    .lang { display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: #f2f0eb; border: 1px solid var(--line-2); }
+    .lang { position: relative; isolation: isolate; display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: #f2f0eb; border: 1px solid var(--line-2); }
     .lang a { min-width: 40px; min-height: 30px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-decoration: none; color: var(--ink-sub); }
     .lang a:hover { color: var(--ink); text-decoration: none; }
-    .lang a[aria-current="page"] { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); }
+    .lang::before { content: ""; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: 999px; background: #fff; box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); transition: translate 320ms cubic-bezier(.22, 1, .36, 1), background 220ms, box-shadow 220ms; }
+    .lang:has(a:last-child[aria-current="page"])::before { translate: 100% 0; }
+    .lang a[aria-current="page"] { color: var(--ink); }
     .site-nav .get { display: inline-flex; align-items: center; min-height: 38px; padding: 8px 16px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
     .site-nav .get:hover { background: #4346d8; text-decoration: none; }
     .site-footer { border-top: 1px solid var(--line-2); padding: 40px 0 36px; font-size: 13px; line-height: 1.6; color: var(--ink-sub); }
@@ -116,6 +118,8 @@
     }
     @media (max-width: 400px) { .site-nav .brand span { display: none; } }
   </style>
+  <link rel="stylesheet" href="/motion.css" />
+  <script src="/motion.js"></script>
 </head>
 <body>
   <header class="site-nav"><div class="site-nav-inner"><a class="brand" href="/" aria-label="Readgate home"><img src="/icon-128.png" alt="" width="28" height="28" /><span>Readgate</span></a><div class="site-nav-end"><nav class="lang" aria-label="Language"><a href="/imprint" lang="en" hreflang="en" aria-current="page">EN</a><a href="/impressum" lang="de" hreflang="de">DE</a></nav><a class="get" href="https://apps.apple.com/app/id6761989769">Get the app</a></div></div></header>
