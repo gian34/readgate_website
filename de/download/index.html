@@ -59,10 +59,12 @@
     .nav-links + .nav-end { margin-left: 4px; }
     .nav-inner > .nav-end:nth-child(2) { margin-left: auto; }
 
-    .lang { display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: var(--soft); border: 1px solid var(--line); }
+    .lang { position: relative; isolation: isolate; display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: var(--soft); border: 1px solid var(--line); }
     .lang a { min-width: 40px; min-height: 30px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-decoration: none; color: var(--muted); transition: background 160ms, color 160ms; }
     .lang a:hover { color: var(--ink); }
-    .lang a[aria-current="page"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); }
+    .lang::before { content: ""; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: 999px; background: var(--card); box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); transition: translate 320ms var(--ease), background 220ms, box-shadow 220ms; }
+    .lang:has(a:last-child[aria-current="page"])::before { translate: 100% 0; }
+    .lang a[aria-current="page"] { color: var(--ink); }
 
     .button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 14px 28px; border-radius: 999px; border: 0; text-decoration: none; font-size: 17px; font-weight: 700; letter-spacing: -.015em; background: var(--brand); color: #fff; transition: background 160ms, transform 160ms var(--ease), box-shadow 160ms; }
     .button:hover { background: var(--brand-hover); }
@@ -111,7 +113,8 @@
     .dl-top { display: flex; justify-content: center; margin-bottom: 36px; }
     .dl-top .lang { background: rgba(255,255,255,.1); border-color: transparent; }
     .dl-top .lang a { color: #c9caff; }
-    .dl-top .lang a[aria-current="page"] { background: #fff; color: var(--brand-deep); box-shadow: none; }
+    .dl-top .lang::before { background: #fff; box-shadow: none; }
+    .dl-top .lang a[aria-current="page"] { color: var(--brand-deep); }
     .logo { width: 96px; height: 96px; margin: 0 auto 28px; border-radius: 22px; box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 18px 40px rgba(0,0,0,.35); }
     h1 { margin: 0; font-size: clamp(42px, 10vw, 64px); line-height: 1.02; font-weight: 800; letter-spacing: -.05em; text-wrap: balance; }
     p { margin: 20px auto 0; max-width: 460px; font-size: 18px; font-weight: 500; line-height: 1.5; color: #c9caff; }
@@ -123,10 +126,12 @@
     .legal a { color: inherit; text-decoration: underline; }
     @media (max-width: 520px) { .qr { display: none; } .actions .button { width: 100%; padding-left: 16px; padding-right: 16px; } }
   </style>
+  <link rel="stylesheet" href="/motion.css" />
+  <script src="/motion.js"></script>
 </head>
 <body>
   <main>
-    <div class="dl-top"><nav class="lang" aria-label="Sprache"><a href="/de/download" lang="de" hreflang="de" aria-current="page">DE</a><a href="/download" lang="en" hreflang="en">EN</a></nav></div>
+    <div class="dl-top"><nav class="lang" aria-label="Sprache"><a href="/download" lang="en" hreflang="en">EN</a><a href="/de/download" lang="de" hreflang="de" aria-current="page">DE</a></nav></div>
     <img class="logo" src="/icon-180.png" alt="" width="96" height="96" />
     <h1>Jedes Mal <span class="sticker">klüger.</span></h1>
     <p>Erst liest du eine kurze Seite auf Wikipedia, dann öffnet sich deine App. Du startest kostenlos und kannst Pro dazubuchen.</p>
