@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-itunes-app" content="app-id=6761989769" />
+  <title>プライバシーポリシー · Readgateアプリブロッカー</title>
+  <meta name="description" content="Readgateのプライバシーポリシー：端末内のデータ、コンテンツのリクエスト、サブスクリプション、分析、クラッシュレポート、保存期間、プライバシーに関する権利。" />
+  <link rel="canonical" href="https://readgateapp.com/ja/privacy" />
+  <link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+  <link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+  <link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+  <link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+  <link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+  <link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+  <link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+  <link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+  <link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+  <link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+  <link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+  <link rel="icon" type="image/png" href="/icon-128.png" />
+  <link rel="apple-touch-icon" href="/icon-180.png" />
+  <meta property="og:image" content="https://readgateapp.com/og-image.png" />
+  <meta property="og:image:secure_url" content="https://readgateapp.com/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Readgateのロゴ" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://readgateapp.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Readgateのロゴ" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --line-2:     #e3e0d8;
+      --paper:      #fbfaf7;
+      --ink:        #1d1d1f;
+      --ink-sub:    #6e6e73;
+      --ink-faint:  #6e6e73;
+      --line:       #dcdce1;
+      --brand:      #5154ed;
+      --serif:      "Inter", Georgia, serif;
+      --sans:       -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--paper);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.7;
+      padding: 0 24px 96px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding-top: 44px; }
+
+    .logo {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 20px; font-weight: 650; letter-spacing: -.045em;
+      color: var(--ink); text-decoration: none;
+      margin-bottom: clamp(48px, 8vw, 80px);
+    }
+    .logo img { width: 28px; height: 28px; border-radius: 8px; }
+
+    h1 {
+      font-family: var(--sans); font-weight: 650; color: var(--ink);
+      font-size: clamp(40px, 7vw, 66px); line-height: 1.04;
+      letter-spacing: -.055em; margin-bottom: 18px;
+    }
+    .meta { font-size: 15px; color: var(--ink-sub); margin-bottom: clamp(36px, 6vw, 52px); }
+
+    h2 { font-family: var(--sans); font-weight: 600; font-size: 23px;
+      letter-spacing: -0.02em; color: var(--ink); margin: 40px 0 12px; }
+    p { color: var(--ink-sub); margin-bottom: 14px; }
+    ul { color: var(--ink-sub); padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 7px; }
+    strong { color: var(--ink); font-weight: 600; }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .footer {
+      margin-top: clamp(56px, 9vw, 80px); padding-top: 26px;
+      border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--ink-faint);
+    }
+    .footer a { color: var(--ink-sub); }
+
+    :focus-visible { outline: 3px solid var(--brand); outline-offset: 4px; }
+    .footer a { display: inline-block; min-height: 44px; padding-block: 10px; }
+    @media (max-width: 680px) {
+      body { padding-inline: 20px; padding-bottom: 64px; }
+      .wrap { padding-top: 28px; }
+      .logo { margin-bottom: 44px; font-size: 18px; }
+      h1 { font-size: clamp(38px, 10vw, 54px); }
+      h2 { font-size: 21px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+
+    /* Shared site header and footer, as on the home page. */
+    body { padding: 0 !important; background: var(--paper); }
+    .wrap h1 { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+    .wrap { width: min(calc(100% - 48px), 760px); max-width: none; padding-bottom: 96px; }
+    .site-nav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--line-2); }
+    .site-nav-inner { width: min(calc(100% - 48px), 1160px); min-height: 64px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+    .site-nav .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 19px; font-weight: 700; letter-spacing: -.035em; }
+    .site-nav .brand img { width: 28px; height: 28px; border-radius: 7px; }
+    .site-nav-end { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+    .lang { position: relative; isolation: isolate; display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: #f2f0eb; border: 1px solid var(--line-2); }
+    .lang a { min-width: 40px; min-height: 30px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-decoration: none; color: var(--ink-sub); }
+    .lang a:hover { color: var(--ink); text-decoration: none; }
+    .lang::before { content: ""; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: 999px; background: #fff; box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); transition: translate 320ms cubic-bezier(.22, 1, .36, 1), background 220ms, box-shadow 220ms; }
+    .lang:has(a:last-child[aria-current="page"])::before { translate: 100% 0; }
+    .lang a[aria-current="page"] { color: var(--ink); }
+    .site-nav .get { display: inline-flex; align-items: center; min-height: 38px; padding: 8px 16px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .site-nav .get:hover { background: #4346d8; text-decoration: none; }
+    .site-footer { border-top: 1px solid var(--line-2); padding: 40px 0 36px; font-size: 13px; line-height: 1.6; color: var(--ink-sub); }
+    .site-footer-inner { width: min(calc(100% - 48px), 1160px); margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; }
+    .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+    .site-footer nav a { display: inline-flex; min-height: 40px; align-items: center; color: var(--ink-sub); text-decoration: none; }
+    .site-footer nav a:hover { color: var(--ink); text-decoration: underline; }
+    .site-footer p { margin: 0; width: 100%; font-size: 12px; color: var(--ink-faint); }
+    @media (max-width: 680px) {
+      .wrap { width: calc(100% - 40px); padding-bottom: 64px; }
+      .site-nav-inner, .site-footer-inner { width: calc(100% - 40px); }
+    }
+    @media (max-width: 400px) { .site-nav .brand span { display: none; } }
+  </style>
+  <link rel="stylesheet" href="/motion.css" />
+  <script src="/motion.js"></script>
+</head>
+<body>
+  <header class="site-nav"><div class="site-nav-inner"><a class="brand" href="/" aria-label="Readgateホーム"><img src="/icon-128.png" alt="" width="28" height="28" /><span>Readgate</span></a><div class="site-nav-end"><nav class="lang" aria-label="言語"><a href="/privacy" lang="en" hreflang="en">EN</a><a href="/ja/privacy" lang="ja" hreflang="ja" aria-current="page">JA</a></nav><a class="get" href="https://apps.apple.com/app/id6761989769">アプリを入手</a></div></div></header>
+  <div class="wrap">
+
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">現在のReadgate iPhone版とウェブサイトが対象です。最終更新日：2026年12月5日。 <a href="/privacy" hreflang="en" lang="en">English</a></p>
+
+    <p>Readgateは、選んだアプリやウェブサイトの前に、短い学びの時間を置くためのアプリです。このポリシーでは、どの情報がiPhoneの中にとどまるか、どの限られた情報がサービス提供者によって処理されるか、そしてどんな選択肢があるかを説明します。</p>
+
+    <h2>1. 適用範囲と連絡先</h2>
+    <p>このポリシーは、Readgate iPhoneアプリ、そのiOS拡張機能、readgateapp.com、および当方に送られたサポートへのお問い合わせに適用されます。ここで説明する処理の管理者は次のとおりです。</p>
+    <p>Ioannis Mpairaktaridis<br /> Readgate<br /> c/o Akteno#2950<br /> Am Hauptbahnhof 12<br /> 60329 Frankfurt am Main<br /> Germany</p>
+    <p>提供者が自らの規約に基づいて独立して処理を行う場合、その処理の責任はその提供者が負います。プライバシーに関する質問や請求は、<a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>に送ることができます。</p>
+    <p>Readgateにアカウントは必要ありません。広告識別子は使わず、個人情報を販売せず、第三者の広告ターゲティングにデータを使うこともありません。</p>
+
+    <h2>2. 端末に保存される情報</h2>
+    <p>アプリは、Readgateを動かし、使う人に合わせるために必要な情報を端末内に保存します。たとえば次のものです。</p>
+    <ul>
+      <li>ロックするアプリ、ウェブサイト、カテゴリについての、Family Controlsでの選択。iOSがロックをかけたり外したりできるよう、この選択は端末内でReadgateのiOS拡張機能と共有されます。</li>
+      <li>オンボーディングの回答、目標、選んだテーマ、読書の好み、リアクション、設定や許可の状態。</li>
+      <li>スケジュール、解除時間の長さ、猶予時間、1日の上限、現在の解除状態、ローカル通知の状態などのロックの設定。</li>
+      <li>最近の読書セッション最大500件。コンテンツのタイトル、出典URL、カテゴリ、日時、読んだ時間、読み終えたかどうかと解除の状態、関連する進み具合の統計が含まれることがあります。</li>
+      <li>ダウンロードしたコンテンツやアプリに組み込まれたコンテンツ、コンテンツのキュー、そして読み込みを速くしオフラインでも使えるようにするための自社の設定キャッシュ。</li>
+    </ul>
+    <p>Readgateは、スクリーンタイムの全般的な履歴を受け取りません。ロックしたアプリの名前やウェブサイトのドメインを、Readgateのサーバー、プロダクト分析、クラッシュレポートに意図的に送ることはありません。</p>
+
+    <h2>3. コンテンツと自社へのネットワークリクエスト</h2>
+    <p>一部のWikipedia記事とパブリックドメインの文章はアプリに組み込まれており、コンテンツのリクエストは必要ありません。ネットワーク上のコンテンツを使う場合、Readgateは厳選したページを、Wikipediaやその他のウィキメディアのサービスに直接リクエストすることがあります。これらの提供者は、<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">ウィキメディアのプライバシーポリシー</a>に基づき、IPアドレス、ユーザーエージェント、リクエストされたページ、リクエストの日時などの通常の接続データを受け取ります。</p>
+    <p>アプリはまた、厳選したタイトルの索引と設定をreadgateapp.comにリクエストします。これらのリクエストでは、IPアドレス、アプリのバージョンまたはユーザーエージェント、リクエストされたファイル、リクエストの日時などの通常のサーバーログのデータが伝わることがあります。Readgateは、ロックしたアプリの選択や読書履歴をこれらのリクエストに含めません。</p>
+
+    <h2>4. 購入とサブスクリプション</h2>
+    <p>App Storeでの支払いはAppleが処理します。Readgateは<a href="https://www.revenuecat.com/privacy-policy">RevenueCat</a>を使って、Proのペイウォールを表示し、購入を検証し、購入を復元し、サブスクリプションの管理機能を提供し、Proが有効かどうかを判定します。</p>
+    <p>RevenueCatは、自動で生成されるアプリのユーザー識別子、Appleのレシートと購入履歴、製品と利用権の識別子、サブスクリプションの日付と状態、端末とアプリの情報、国または通貨の情報、そしてペイウォールや特典コードの操作をどこで開いたかといった、限られたペイウォールの状況を処理することがあります。Readgateは、RevenueCatにメールアドレスや氏名のわかるアカウント識別子を設定しません。</p>
+
+    <h2>5. 匿名のプロダクト分析</h2>
+    <p>Readgateは、EUのエンドポイントで設定した<a href="https://posthog.com/privacy">PostHog</a>を使い、オンボーディング、ロック、サブスクリプションの画面がうまく機能しているかを把握します。PostHogは匿名のインストール識別子を割り当て、アプリと端末の技術的なメタデータを受け取ることがあります。</p>
+    <p>イベントには、次のものが含まれることがあります。オンボーディングのステップと、選んだ目標、職業、気分やテーマのラベル。許可の結果。選んだアプリ、カテゴリ、ウェブサイトの数。ペイウォールの表示元と結果。コンテンツのカテゴリと種類。気分の段階。読んだ時間またはスキップまでの時間。解除のきっかけと結果。選んだ介入のスタイル。テーマの詳細の件数。ブロック画面からの引き継ぎの経路。技術的な例外の種類またはメッセージ。</p>
+    <p>Readgateは、ロックしたアプリの名前、ウェブサイトのドメイン、コンテンツのタイトル、サポートへのメッセージ、メールアドレス、Appleアカウント、広告識別子をPostHogに意図的に送ることはありません。人物プロファイル、アンケート、機能フラグ、リモート設定、ライフサイクルイベントの自動取得は無効にしています。</p>
+
+    <h2>6. エラーとクラッシュのレポート</h2>
+    <p>Readgateは、クラッシュや予期しない不具合を診断するため、EUの取り込みエンドポイントを通じて<a href="https://sentry.io/privacy/">Sentry</a>を使います。レポートには、アプリとOSのバージョン、端末のモデル、スタックトレース、エラーメッセージ、直近の技術的な操作の記録、アプリのセッションの状態、そして同じ技術的な不具合を2つのシステムで照らし合わせるための匿名のPostHog識別子が含まれることがあります。</p>
+    <p>Sentryは、個人情報の既定の送信、スクリーンショット、パフォーマンスのトレースをすべて無効にして設定しています。さらにReadgateは、イベントを送る前に、メールアドレスのような文字列、選択のトークン、コンテンツのURL、アプリや記事の文脈をクライアント側で取り除いています。どんな除去の仕組みでも、想定外の値をすべて取り除けるとは限りません。そのため、レポートの用途はアプリの診断に限っています。</p>
+
+    <h2>7. 通知、ウェブサイト、サポート</h2>
+    <p>Readgateは、iOSのブロック画面から戻るためのローカル通知と、解除が終わる少し前に知らせるローカル通知のために、任意で通知の許可を求めます。現在のアプリは、マーケティング用のプッシュ通知に登録せず、プッシュトークンもアップロードしません。</p>
+    <p>ウェブサイトはCookieを設定せず、分析や広告も使いません。フォントと画像は自社のサイトから配信し、第三者からは何も読み込みません。readgateapp.comは、GitHub, Inc.（88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA）のサービスであるGitHub Pagesでホストされています。サイトを訪れると、GitHubはサイトを配信し攻撃から守るために、IPアドレス、日時、リクエストされたページ、参照元、ブラウザのユーザーエージェントを処理します。法的根拠は、安全で利用できるウェブサイトに対する当方の正当な利益です（GDPR第6条第1項(f)）。GitHubはEU・米国データプライバシーフレームワークの認証を受けています（GDPR第45条）。詳しくは<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーに関する声明</a>を参照してください。</p>
+    <p>サポートにメールを送ると、当方はメールアドレス、メッセージ、そして添付したもの（スクリーンショット、画面収録、端末のモデル、iOSのバージョン、アプリのバージョンなど）を受け取ります。お問い合わせの調査に必要のない情報は含めないでください。</p>
+
+    <h2>8. 意図的に収集しない情報</h2>
+    <ul>
+      <li>Readgateのアカウントのプロフィール、氏名、電話番号、郵送先の住所は必要ありません。</li>
+      <li>正確な位置情報、連絡先、写真ライブラリ、カメラ、マイク、ヘルスケアやフィットネスのデータは収集しません。</li>
+      <li>広告識別子、アプリをまたいだトラッキング、第三者の広告データは収集しません。</li>
+      <li>スクリーンタイムの全般的な履歴や、Appleの選択画面で選んだもの以外のアプリの一覧は収集しません。</li>
+    </ul>
+
+    <h2>9. 目的と法的根拠</h2>
+    <p>GDPR、英国GDPR、または同様の法律が適用される場合、Readgateは次のために必要な範囲で情報を処理します。求められたアプリとサブスクリプションを提供するため（GDPR第6条第1項(b)）、法的義務を守るため（GDPR第6条第1項(c)）、そしてサービスの安全確保、不具合の修正、購入に関する不正の防止、主要な機能の流れがうまく機能しているかの把握という正当な利益のため（GDPR第6条第1項(f)）です。これらの利益は、データが限定的で仮名化されていることを踏まえて比較衡量しています。法律上同意が必要な場合は、別に同意を求め、その同意は撤回できます。</p>
+
+    <h2>10. 共有と国外での処理</h2>
+    <p>情報は、上に挙げた提供者とだけ、それぞれの役割に必要な範囲で共有します。購入にはAppleとRevenueCat、プロダクト分析にはPostHog、診断にはSentry、ネットワーク上のコンテンツにはウィキメディアのサービス、配信と安全にはウェブサイトのホスト、サポートにはメールの提供者です。法律で求められる場合や、利用者、Readgate、または公衆を守るために必要な場合にも、情報を開示することがあります。</p>
+    <p>PostHogとSentryは、EUのエンドポイントを使うよう設定しています。それでも、一部の提供者やその再委託先が、居住国や欧州経済領域（EEA）の外で情報を処理することがあります。国外移転に使う保護措置は、各提供者のプライバシーに関する規約に記載されています。</p>
+
+    <h2>11. 保存期間と削除</h2>
+    <ul>
+      <li>アプリのローカルデータは、置き換えられるか、アプリごとの上限に達するか、Readgateを削除するかそのデータを消去するまで残ります。アプリを削除しても、AppleやRevenueCatが保有する購入記録は削除されません。</li>
+      <li>Sentryのクラッシュレポートは、現在のプロジェクト設定により90日間保存されます。</li>
+      <li>PostHogのイベントは、Readgateのプロジェクトで有効な保存期間の設定に従って保存され、プロダクト分析に必要なくなった時点で削除または集計されます。</li>
+      <li>AppleとRevenueCatは、サブスクリプション、会計、不正防止、返金、法的義務のために必要な範囲で購入記録を保存します。</li>
+      <li>サポートのメールとホスティングのログは、お問い合わせへの回答、サービスの運営と安全確保、紛争の解決、法的義務の履行に必要な期間だけ保存します。</li>
+    </ul>
+
+    <h2>12. プライバシーに関する権利</h2>
+    <p>お住まいの地域によっては、アクセス、訂正、消去、処理の制限、処理への異議を求める権利、一部の情報を持ち運びできる形で受け取る権利、同意を撤回する権利、そしてヘッセン州データ保護・情報自由監察官などのデータ保護監督機関に苦情を申し立てる権利があります。請求するには、<a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>に連絡してください。</p>
+    <p>Readgateにはアカウントがなく、ほとんどのデータは端末の中にだけあるため、該当する匿名の識別子や購入の情報を伝えてもらわない限り、特定の分析、診断、購入の記録を見つけられない場合があります。ローカルの履歴は、アプリを削除すると消去できます。通知の許可とスクリーンタイムへのアクセスは、iPhoneの設定で管理できます。</p>
+
+    <h2>13. 子どものプライバシー</h2>
+    <p>Readgateは13歳未満の子どもを対象としておらず、子どもから個人情報を故意に収集することはありません。子どもがサポートやその他の経路を通じて情報を提供したと思われる場合は、連絡してください。内容を確認し、必要に応じて削除します。</p>
+
+    <h2>14. コンテンツの権利と出典の表示</h2>
+    <p>Readgateには、オリジナルの素材、編集した素材、パブリックドメインの素材、オープンナレッジの素材が含まれます。<a href="https://www.wikipedia.org">Wikipedia</a>やその他のウィキメディアのプロジェクトのコンテンツは、出典が示すライセンス、多くの場合は<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>のもとで利用できます。該当する場合は出典へのリンクを表示します。Readgateはウィキメディア財団と提携しておらず、その承認も受けていません。</p>
+
+    <h2>15. 変更と連絡先</h2>
+    <p>Readgateのデータの扱いが変わった場合は、このポリシーとその日付を更新します。重要な変更は、必要とされる場合に告知します。プライバシーに関する質問や請求は、<a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>に連絡してください。</p>
+  </div>
+  <footer class="site-footer"><div class="site-footer-inner"><nav aria-label="フッター"><a href="/faq">よくある質問</a><a href="/support">サポート</a><a href="/ja/privacy">プライバシー</a><a href="/ja/terms">利用規約</a><a href="/imprint">運営者情報</a><a href="mailto:hello@readgateapp.com">お問い合わせ</a></nav><p>&copy; 2026 Readgate · Readgateはウィキメディア財団と提携しておらず、その承認も受けていません。Wikipediaはウィキメディア財団の商標です。</p></div></footer>
+</body>
+</html>

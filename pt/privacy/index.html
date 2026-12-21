@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-itunes-app" content="app-id=6761989769" />
+  <title>Política de Privacidade · Readgate bloqueador de apps</title>
+  <meta name="description" content="Política de Privacidade do Readgate: dados no aparelho, pedidos de conteúdo, assinaturas, análise de uso, relatórios de falhas, retenção e seus direitos." />
+  <link rel="canonical" href="https://readgateapp.com/pt/privacy" />
+  <link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+  <link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+  <link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+  <link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+  <link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+  <link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+  <link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+  <link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+  <link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+  <link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+  <link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+  <link rel="icon" type="image/png" href="/icon-128.png" />
+  <link rel="apple-touch-icon" href="/icon-180.png" />
+  <meta property="og:image" content="https://readgateapp.com/og-image.png" />
+  <meta property="og:image:secure_url" content="https://readgateapp.com/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Logotipo do Readgate" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://readgateapp.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Logotipo do Readgate" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --line-2:     #e3e0d8;
+      --paper:      #fbfaf7;
+      --ink:        #1d1d1f;
+      --ink-sub:    #6e6e73;
+      --ink-faint:  #6e6e73;
+      --line:       #dcdce1;
+      --brand:      #5154ed;
+      --serif:      "Inter", Georgia, serif;
+      --sans:       -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--paper);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.7;
+      padding: 0 24px 96px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding-top: 44px; }
+
+    .logo {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 20px; font-weight: 650; letter-spacing: -.045em;
+      color: var(--ink); text-decoration: none;
+      margin-bottom: clamp(48px, 8vw, 80px);
+    }
+    .logo img { width: 28px; height: 28px; border-radius: 8px; }
+
+    h1 {
+      font-family: var(--sans); font-weight: 650; color: var(--ink);
+      font-size: clamp(40px, 7vw, 66px); line-height: 1.04;
+      letter-spacing: -.055em; margin-bottom: 18px;
+    }
+    .meta { font-size: 15px; color: var(--ink-sub); margin-bottom: clamp(36px, 6vw, 52px); }
+
+    h2 { font-family: var(--sans); font-weight: 600; font-size: 23px;
+      letter-spacing: -0.02em; color: var(--ink); margin: 40px 0 12px; }
+    p { color: var(--ink-sub); margin-bottom: 14px; }
+    ul { color: var(--ink-sub); padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 7px; }
+    strong { color: var(--ink); font-weight: 600; }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .footer {
+      margin-top: clamp(56px, 9vw, 80px); padding-top: 26px;
+      border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--ink-faint);
+    }
+    .footer a { color: var(--ink-sub); }
+
+    :focus-visible { outline: 3px solid var(--brand); outline-offset: 4px; }
+    .footer a { display: inline-block; min-height: 44px; padding-block: 10px; }
+    @media (max-width: 680px) {
+      body { padding-inline: 20px; padding-bottom: 64px; }
+      .wrap { padding-top: 28px; }
+      .logo { margin-bottom: 44px; font-size: 18px; }
+      h1 { font-size: clamp(38px, 10vw, 54px); }
+      h2 { font-size: 21px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+
+    /* Shared site header and footer, as on the home page. */
+    body { padding: 0 !important; background: var(--paper); }
+    .wrap h1 { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+    .wrap { width: min(calc(100% - 48px), 760px); max-width: none; padding-bottom: 96px; }
+    .site-nav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--line-2); }
+    .site-nav-inner { width: min(calc(100% - 48px), 1160px); min-height: 64px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+    .site-nav .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 19px; font-weight: 700; letter-spacing: -.035em; }
+    .site-nav .brand img { width: 28px; height: 28px; border-radius: 7px; }
+    .site-nav-end { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+    .lang { position: relative; isolation: isolate; display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: #f2f0eb; border: 1px solid var(--line-2); }
+    .lang a { min-width: 40px; min-height: 30px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-decoration: none; color: var(--ink-sub); }
+    .lang a:hover { color: var(--ink); text-decoration: none; }
+    .lang::before { content: ""; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: 999px; background: #fff; box-shadow: 0 1px 2px rgba(20,17,122,.12), 0 0 0 1px rgba(20,17,122,.06); transition: translate 320ms cubic-bezier(.22, 1, .36, 1), background 220ms, box-shadow 220ms; }
+    .lang:has(a:last-child[aria-current="page"])::before { translate: 100% 0; }
+    .lang a[aria-current="page"] { color: var(--ink); }
+    .site-nav .get { display: inline-flex; align-items: center; min-height: 38px; padding: 8px 16px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .site-nav .get:hover { background: #4346d8; text-decoration: none; }
+    .site-footer { border-top: 1px solid var(--line-2); padding: 40px 0 36px; font-size: 13px; line-height: 1.6; color: var(--ink-sub); }
+    .site-footer-inner { width: min(calc(100% - 48px), 1160px); margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; }
+    .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+    .site-footer nav a { display: inline-flex; min-height: 40px; align-items: center; color: var(--ink-sub); text-decoration: none; }
+    .site-footer nav a:hover { color: var(--ink); text-decoration: underline; }
+    .site-footer p { margin: 0; width: 100%; font-size: 12px; color: var(--ink-faint); }
+    @media (max-width: 680px) {
+      .wrap { width: calc(100% - 40px); padding-bottom: 64px; }
+      .site-nav-inner, .site-footer-inner { width: calc(100% - 40px); }
+    }
+    @media (max-width: 400px) { .site-nav .brand span { display: none; } }
+  </style>
+  <link rel="stylesheet" href="/motion.css" />
+  <script src="/motion.js"></script>
+</head>
+<body>
+  <header class="site-nav"><div class="site-nav-inner"><a class="brand" href="/" aria-label="Início do Readgate"><img src="/icon-128.png" alt="" width="28" height="28" /><span>Readgate</span></a><div class="site-nav-end"><nav class="lang" aria-label="Idioma"><a href="/privacy" lang="en" hreflang="en">EN</a><a href="/pt/privacy" lang="pt-BR" hreflang="pt-BR" aria-current="page">PT</a></nav><a class="get" href="https://apps.apple.com/app/id6761989769">Baixar o app</a></div></div></header>
+  <div class="wrap">
+
+    <h1>Política de Privacidade</h1>
+    <p class="meta">Para a versão atual do Readgate para iPhone e para o site. Última atualização: 5 de dezembro de 2026. <a href="/privacy" hreflang="en" lang="en">English</a></p>
+
+    <p>O Readgate foi feito para colocar um breve momento de aprendizado antes de apps e sites selecionados. Esta política explica quais informações ficam no seu iPhone, quais informações limitadas são tratadas por prestadores de serviços e quais escolhas você tem.</p>
+
+    <h2>1. Abrangência e contato</h2>
+    <p>Esta política se aplica ao app Readgate para iPhone, às suas extensões do iOS, ao site readgateapp.com e aos pedidos de suporte enviados a nós. O responsável pelo tratamento descrito aqui é:</p>
+    <p>Ioannis Mpairaktaridis<br /> Readgate<br /> c/o Akteno#2950<br /> Am Hauptbahnhof 12<br /> 60329 Frankfurt am Main<br /> Germany</p>
+    <p>Quando um prestador age de forma independente, segundo os próprios termos, ele é responsável pelo próprio tratamento. Dúvidas e pedidos sobre privacidade podem ser enviados para <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>.</p>
+    <p>O Readgate não exige conta. Ele não usa identificadores de publicidade, não vende informações pessoais e não usa dados para direcionamento de publicidade de terceiros.</p>
+
+    <h2>2. Informações armazenadas no seu aparelho</h2>
+    <p>O app armazena localmente as informações necessárias para funcionar e personalizar o Readgate, entre elas:</p>
+    <ul>
+      <li>Sua seleção, feita com o Family Controls, de apps, sites e categorias bloqueados. A seleção é compartilhada localmente com as extensões do iOS do Readgate para que o iOS possa aplicar e remover os bloqueios.</li>
+      <li>Respostas da apresentação inicial, objetivos, temas escolhidos, preferências de leitura, reações e o estado da configuração e das permissões.</li>
+      <li>Ajustes de bloqueio, como horários, duração do desbloqueio, tempo de tolerância, limite diário, estado atual do desbloqueio e estado das notificações locais.</li>
+      <li>Até 500 sessões de leitura recentes, que podem incluir título do conteúdo, URL da fonte, categorias, data e hora, tempo de leitura, status de conclusão e de desbloqueio e estatísticas de progresso relacionadas.</li>
+      <li>Conteúdo baixado ou incluído no app, filas de conteúdo e caches de configuração próprios, usados para carregar mais rápido e funcionar sem internet.</li>
+    </ul>
+    <p>O Readgate não recebe seu histórico geral do Tempo de Uso. Nomes de apps bloqueados e domínios de sites não são enviados intencionalmente aos servidores do Readgate, à análise de uso do produto nem aos relatórios de falhas.</p>
+
+    <h2>3. Conteúdo e solicitações de rede próprias</h2>
+    <p>Um pequeno conjunto de artigos da Wikipédia e de trechos em domínio público vem incluído no app e não exige nenhuma solicitação de conteúdo. Quando é usado conteúdo da rede, o Readgate pode solicitar páginas selecionadas diretamente à Wikipédia ou a outros serviços da Wikimedia. Esses prestadores recebem dados normais de conexão, como endereço IP, agente de usuário, página solicitada e horário da solicitação, nos termos da <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Política de Privacidade da Wikimedia</a>.</p>
+    <p>O app também solicita ao readgateapp.com um índice de títulos selecionados e uma configuração. Essas solicitações podem expor dados normais de registro do servidor, como endereço IP, versão do app ou agente de usuário, arquivo solicitado e horário da solicitação. O Readgate não inclui nessas solicitações sua seleção de apps bloqueados nem seu histórico de leitura.</p>
+
+    <h2>4. Compras e assinaturas</h2>
+    <p>A Apple processa os pagamentos da App Store. O Readgate usa o <a href="https://www.revenuecat.com/privacy-policy">RevenueCat</a> para mostrar a tela de assinatura do Pro, validar compras, restaurar compras, oferecer o gerenciamento da assinatura e verificar se o Pro está ativo.</p>
+    <p>O RevenueCat pode tratar um identificador de usuário do app gerado automaticamente, o recibo e o histórico de compras da Apple, identificadores de produtos e de direitos de acesso, datas e status da assinatura, informações do aparelho e do app, informações de país ou moeda e um contexto limitado da tela de assinatura, por exemplo onde a tela de assinatura ou a ação de um código de benefício foi aberta. O Readgate não define endereço de e-mail nem identificador de conta com nome no RevenueCat.</p>
+
+    <h2>5. Análise anônima de uso do produto</h2>
+    <p>O Readgate usa o <a href="https://posthog.com/privacy">PostHog</a>, configurado com seu endpoint na UE, para entender se a apresentação inicial, os bloqueios de leitura e as telas de assinatura funcionam. O PostHog atribui um identificador anônimo de instalação e pode receber metadados técnicos do app e do aparelho.</p>
+    <p>Os eventos podem incluir a etapa da apresentação inicial e os rótulos de objetivo, profissão, sentimento ou tema escolhidos; o resultado da autorização; a quantidade de apps, categorias e sites selecionados; a origem e o resultado da tela de assinatura; a categoria e o tipo de conteúdo; a faixa de humor; o tempo de leitura ou até pular; a origem e o resultado do desbloqueio; o estilo de intervenção escolhido; contagens de detalhes por tema; o caminho de passagem a partir da tela de bloqueio; e o tipo ou a mensagem de exceções técnicas.</p>
+    <p>O Readgate não envia intencionalmente ao PostHog nomes de apps bloqueados, domínios de sites, títulos de conteúdo, mensagens de suporte, endereços de e-mail, Contas Apple nem identificadores de publicidade. Perfis de pessoas, pesquisas, sinalizadores de recursos, configuração remota e a captura automática de eventos do ciclo de vida estão desativados.</p>
+
+    <h2>6. Relatórios de erros e falhas</h2>
+    <p>O Readgate usa o <a href="https://sentry.io/privacy/">Sentry</a> por meio do seu endpoint de recebimento na UE para diagnosticar falhas e erros inesperados. Os relatórios podem incluir a versão do app e do sistema, o modelo do aparelho, o rastreamento de pilha, a mensagem de erro, registros técnicos recentes, o status da sessão do app e o identificador anônimo do PostHog, para que a mesma falha técnica possa ser relacionada nos dois sistemas.</p>
+    <p>O Sentry está configurado com as informações pessoais padrão desativadas, as capturas de tela desativadas e o rastreamento de desempenho desativado. Além disso, o Readgate remove no próprio aparelho, antes do envio dos eventos, textos parecidos com e-mails, tokens de seleção, URLs de conteúdo e o contexto de apps ou artigos. Nenhum filtro garante a remoção de todo valor inesperado, por isso os relatórios servem apenas para diagnosticar o app.</p>
+
+    <h2>7. Notificações, site e suporte</h2>
+    <p>O Readgate pede uma permissão opcional de notificações para notificações locais que trazem você de volta da tela de bloqueio do iOS e avisam pouco antes de um desbloqueio terminar. O app atual não se registra para notificações push de marketing nem envia um token de push.</p>
+    <p>O site não define cookies e não usa análise de uso nem publicidade. Fontes e imagens vêm do nosso próprio site, e nada é carregado de terceiros. O readgateapp.com é hospedado no GitHub Pages, um serviço da GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EUA. Quando você visita o site, a GitHub trata seu endereço IP, a data e a hora, a página solicitada, a página de origem e o agente de usuário do seu navegador para entregar o site e protegê-lo contra ataques. A base legal é o nosso interesse legítimo em um site seguro e disponível (art. 6.º, n.º 1, alínea f), do RGPD). A GitHub é certificada no âmbito do Data Privacy Framework entre a UE e os EUA (art. 45.º do RGPD). Veja a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade da GitHub</a>.</p>
+    <p>Se você enviar um e-mail ao suporte, recebemos seu endereço de e-mail, sua mensagem e tudo o que você decidir anexar, como capturas de tela, uma gravação de tela, o modelo do aparelho, a versão do iOS ou a versão do app. Não inclua informações que não sejam necessárias para analisar seu pedido.</p>
+
+    <h2>8. Informações que não são coletadas intencionalmente</h2>
+    <ul>
+      <li>Não é exigido perfil de conta no Readgate, nome, número de telefone nem endereço postal.</li>
+      <li>Nenhuma localização precisa, contatos, fototeca, câmera, microfone nem dados de saúde ou de condicionamento físico.</li>
+      <li>Nenhum identificador de publicidade, rastreamento entre apps nem dados de publicidade de terceiros.</li>
+      <li>Nenhum histórico geral do Tempo de Uso nem lista de apps fora da seleção que você faz no seletor da Apple.</li>
+    </ul>
+
+    <h2>9. Finalidades e bases legais</h2>
+    <p>Quando se aplicam o RGPD, o RGPD do Reino Unido ou uma lei semelhante, o Readgate trata informações na medida necessária para fornecer o app e as assinaturas que você solicita (art. 6.º, n.º 1, alínea b), do RGPD), para cumprir obrigações legais (art. 6.º, n.º 1, alínea c), do RGPD) e para interesses legítimos (art. 6.º, n.º 1, alínea f), do RGPD) em proteger o serviço, corrigir falhas, evitar fraudes em compras e entender se os fluxos principais do produto funcionam. Esses interesses são ponderados com a natureza limitada e pseudonimizada dos dados. Quando o consentimento for exigido por lei, ele será pedido separadamente e poderá ser retirado.</p>
+
+    <h2>10. Compartilhamento e tratamento internacional</h2>
+    <p>As informações são compartilhadas apenas com os prestadores descritos acima, na medida necessária para a função de cada um: Apple e RevenueCat para compras; PostHog para análise de uso do produto; Sentry para diagnóstico; serviços da Wikimedia para conteúdo da rede; o provedor de hospedagem do site para entrega e segurança; e o provedor de e-mail para o suporte. Também podemos divulgar informações quando a lei exigir ou quando for necessário para proteger os usuários, o Readgate ou o público.</p>
+    <p>O PostHog e o Sentry estão configurados para usar endpoints na UE. Mesmo assim, alguns prestadores ou seus suboperadores podem tratar informações fora do seu país ou do EEE. Os próprios termos de privacidade deles descrevem as garantias que usam para transferências internacionais.</p>
+
+    <h2>11. Retenção e exclusão</h2>
+    <ul>
+      <li>Os dados locais do app ficam guardados até serem substituídos, atingirem um limite próprio do app ou até você apagar o Readgate ou os dados dele. Apagar o app não apaga os registros de compra mantidos pela Apple ou pelo RevenueCat.</li>
+      <li>Os relatórios de falhas do Sentry são mantidos por 90 dias, conforme a configuração atual do projeto.</li>
+      <li>Os eventos do PostHog são mantidos conforme a configuração de retenção ativa do projeto Readgate e são apagados ou agregados quando não forem mais necessários para a análise do produto.</li>
+      <li>A Apple e o RevenueCat mantêm registros de compra na medida necessária para assinaturas, contabilidade, prevenção de fraudes, reembolsos e obrigações legais.</li>
+      <li>E-mails de suporte e registros de hospedagem são mantidos apenas pelo tempo necessário para responder a pedidos, operar e proteger o serviço, resolver disputas e cumprir obrigações legais.</li>
+    </ul>
+
+    <h2>12. Seus direitos de privacidade</h2>
+    <p>Dependendo de onde você mora, você pode ter direito de acessar, corrigir e apagar dados, de limitar o tratamento ou de se opor a ele, de receber uma cópia portável de certas informações, de retirar o consentimento e de apresentar reclamação a uma autoridade de proteção de dados, como o Comissário de Proteção de Dados e Liberdade de Informação do estado de Hesse. Escreva para <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a> para fazer um pedido.</p>
+    <p>Como o Readgate não tem conta e a maior parte dos dados fica apenas no seu aparelho, talvez não consigamos identificar um registro específico de análise de uso, diagnóstico ou compra, a menos que você informe o identificador anônimo correspondente ou os dados da compra. Você pode apagar o histórico local apagando o app. Você pode gerenciar a permissão de notificações e o acesso ao Tempo de Uso nos Ajustes do iPhone.</p>
+
+    <h2>13. Privacidade de crianças</h2>
+    <p>O Readgate não é destinado a crianças menores de 13 anos, e não coletamos conscientemente informações pessoais de crianças. Se você acredita que uma criança forneceu informações pelo suporte ou por outro canal, entre em contato conosco para que isso seja analisado e, quando for o caso, apagado.</p>
+
+    <h2>14. Direitos sobre o conteúdo e atribuição</h2>
+    <p>O Readgate inclui material original, editorial, de domínio público e de conhecimento livre. O conteúdo da <a href="https://www.wikipedia.org">Wikipédia</a> ou de outros projetos da Wikimedia está disponível sob a licença indicada pela fonte, geralmente <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Os links das fontes são mostrados quando aplicável. O Readgate não é afiliado à Fundação Wikimedia nem endossado por ela.</p>
+
+    <h2>15. Alterações e contato</h2>
+    <p>Se as práticas de dados do Readgate mudarem, esta política e sua data serão atualizadas. Alterações relevantes serão comunicadas quando exigido. Para dúvidas ou pedidos sobre privacidade, escreva para <a href="mailto:hello@readgateapp.com">hello@readgateapp.com</a>.</p>
+  </div>
+  <footer class="site-footer"><div class="site-footer-inner"><nav aria-label="Rodapé"><a href="/faq">Perguntas frequentes</a><a href="/support">Suporte</a><a href="/pt/privacy">Privacidade</a><a href="/pt/terms">Termos</a><a href="/imprint">Informações legais</a><a href="mailto:hello@readgateapp.com">Contato</a></nav><p>&copy; 2026 Readgate · O Readgate não é afiliado à Fundação Wikimedia nem endossado por ela. Wikipédia é uma marca registrada da Fundação Wikimedia.</p></div></footer>
+</body>
+</html>
