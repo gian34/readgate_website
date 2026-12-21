@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/" />
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/" />
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -53,6 +53,60 @@
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/guides/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/guides/" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/de/ratgeber/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/guides/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/guides/" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/guides/read-to-unlock/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/guides/read-to-unlock/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/ratgeber/lesen-vor-dem-scrollen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/guides/read-to-unlock/" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/de/ratgeber/lesen-vor-dem-scrollen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/guides/read-to-unlock/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/ratgeber/lesen-vor-dem-scrollen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/guides/read-to-unlock/" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/guides/block-instagram-iphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/guides/block-instagram-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/ratgeber/instagram-sperren-iphone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/guides/block-instagram-iphone/" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/de/ratgeber/instagram-sperren-iphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/guides/block-instagram-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/ratgeber/instagram-sperren-iphone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/guides/block-instagram-iphone/" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/support</loc>
