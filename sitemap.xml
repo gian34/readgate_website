@@ -75,83 +75,427 @@
   <url>
     <loc>https://readgateapp.com/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/ca/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/cs/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/da/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/de/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://readgateapp.com/es/privacy</loc>
+    <loc>https://readgateapp.com/el/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/fi/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/fr/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://readgateapp.com/it/privacy</loc>
+    <loc>https://readgateapp.com/hr/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/hu/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/id/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/it/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -160,15 +504,31 @@
   <url>
     <loc>https://readgateapp.com/ja/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -177,32 +537,97 @@
   <url>
     <loc>https://readgateapp.com/ko/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://readgateapp.com/nl/privacy</loc>
+    <loc>https://readgateapp.com/nb/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/nl/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -211,15 +636,31 @@
   <url>
     <loc>https://readgateapp.com/pl/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -228,100 +669,691 @@
   <url>
     <loc>https://readgateapp.com/pt/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://readgateapp.com/ro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/sk/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/sl/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/sv/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/tr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/uk/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/vi/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/privacy" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/privacy" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/privacy" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/privacy" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/privacy" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/privacy" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/privacy" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/privacy" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/privacy" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://readgateapp.com/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-07-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://readgateapp.com/de/terms</loc>
+    <loc>https://readgateapp.com/ca/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/cs/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/da/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/de/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://readgateapp.com/es/terms</loc>
+    <loc>https://readgateapp.com/el/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/es/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/fi/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://readgateapp.com/fr/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://readgateapp.com/it/terms</loc>
+    <loc>https://readgateapp.com/hr/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/hu/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/id/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/it/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -330,15 +1362,31 @@
   <url>
     <loc>https://readgateapp.com/ja/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -347,32 +1395,97 @@
   <url>
     <loc>https://readgateapp.com/ko/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://readgateapp.com/nl/terms</loc>
+    <loc>https://readgateapp.com/nb/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/nl/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -381,15 +1494,31 @@
   <url>
     <loc>https://readgateapp.com/pl/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -398,17 +1527,264 @@
   <url>
     <loc>https://readgateapp.com/pt/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
     <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
     <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
     <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/ro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/sk/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/sl/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/sv/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/tr/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/uk/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://readgateapp.com/vi/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readgateapp.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://readgateapp.com/ca/terms" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://readgateapp.com/cs/terms" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://readgateapp.com/da/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://readgateapp.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://readgateapp.com/el/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://readgateapp.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://readgateapp.com/fi/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://readgateapp.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="hr" href="https://readgateapp.com/hr/terms" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://readgateapp.com/hu/terms" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://readgateapp.com/id/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://readgateapp.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://readgateapp.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readgateapp.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://readgateapp.com/nb/terms" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://readgateapp.com/nl/terms" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://readgateapp.com/pl/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://readgateapp.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://readgateapp.com/ro/terms" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://readgateapp.com/sk/terms" />
+    <xhtml:link rel="alternate" hreflang="sl" href="https://readgateapp.com/sl/terms" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://readgateapp.com/sv/terms" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://readgateapp.com/tr/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://readgateapp.com/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://readgateapp.com/vi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readgateapp.com/terms" />
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
